@@ -1,0 +1,71 @@
+# Clinova Study Assistant
+
+A charting practice platform that teaches nursing students to find what matters in a messy patient chart and to write notes that match it.
+
+## The problem
+
+Healthcare workers spend more time fighting their charting systems than using them. In 15 interviews with nurses, nursing and medical students, physicians, EMS, and healthcare leaders, four problems kept coming up:
+
+- excessive documentation
+- fragmented patient information
+- critical information that's hard to find
+- frontline staff having little say over the tools they use
+
+Nursing students feel this first. One described her chart as "a scavenger hunt." Another time, she spent 10 minutes looking for a patient's dry weight before giving up and asking a nurse.
+
+## What we're building
+
+Practice on realistic charts built from synthetic patients ([Synthea](https://synthea.mitre.org/)) in a structured FHIR data layer. No real patient data, ever.
+
+- **Chart retrieval drills:** timed practice finding key facts, like baselines and lab trends, in a realistic, cluttered chart.
+- **Chart-grounded feedback:** notes and SBAR handoffs are checked against the chart's actual data. Missing information, contradictions (for example, "lungs clear" when the chart shows crackles), and nonstandard wording are flagged, and every flag links to the chart evidence behind it.
+
+Both core features are designed to be free for students.
+
+## Why it's different
+
+Academic EHRs teach data entry on clean charts and rely on instructor grading. Simulations and AI tutors score notes against an answer key or rubric. No one trains students to find information in a messy chart, and no one checks notes against the chart itself. Clinova is designed to complement tools like SimChart, not replace them.
+
+The feedback engine is planned around trained models rather than a general-purpose chatbot: a fine-tuned clinical encoder for claim extraction and a contradiction classifier that compares note claims to structured chart data.
+
+## Timeline
+
+```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {'fontSize': '18px', 'lineColor': '#94a3b8', 'cScale0': '#2e7d32', 'cScaleLabel0': '#ffffff', 'cScale1': '#b45309', 'cScaleLabel1': '#ffffff', 'cScale2': '#475569', 'cScaleLabel2': '#ffffff'}}}%%
+timeline
+    section Research · done
+        Sep 2026 : 1 Problem discovery
+        Sep to Oct 2026 : 2 User research
+        Oct to Nov 2026 : 3 Market validation
+    section Design · now
+        Nov to Dec 2026 : 4 Prototyping
+    section Build · planned
+        Jan to Feb 2027 : 5 Core platform
+        Feb to Mar 2027 : 6 Feedback models
+        Apr 2027 : 7 Student testing
+        May 2027 : 8 Release
+```
+
+| Phase | When | Status | Focus |
+|---|---|---|---|
+| [1. Problem discovery](phases/01-problem-discovery/README.md) | Sep 2026 | Done | Picked the domain, mapped existing tools, listed assumptions to test |
+| 2. User research | Sep to Oct 2026 | Done | 15 interviews, thematic analysis, personas |
+| 3. Market validation | Oct to Nov 2026 | Done | Competitor teardown, market sizing, positioning |
+| 4. Prototyping | Nov 2026 to now | In progress | Three wireframe directions, information architecture, click-through prototype |
+| 5. Core platform and drills | Jan to Feb 2027 | Planned | Synthetic patient data layer, chart viewer, timed retrieval drills |
+| 6. Feedback models | Feb to Mar 2027 | Planned | Claim extraction and contradiction detection, trained on notes with planted errors |
+| 7. Student testing | Apr 2027 | Planned | Evaluate with real student notes written on synthetic patients |
+| 8. Release | May 2027 | Planned | Public release of the free core features |
+
+Key decisions and pivots are logged in [docs/decisions.md](docs/decisions.md).
+
+## Repository
+
+```
+docs/      team charter and decision log
+phases/    one folder per phase: goals, findings, and the documents produced
+```
+
+## Team
+
+Six people with backgrounds in ML/AI engineering, cybersecurity, and software engineering. See [docs/team.md](docs/team.md).
