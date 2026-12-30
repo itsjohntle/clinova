@@ -17,6 +17,13 @@ Key decisions and pivots, newest last. Each entry records what we decided, why, 
 **What came next:** Phase 2 interviews would test whether fragmentation is a real, felt problem and for whom.
 **Details:** [Phase 1](../phases/01-problem-discovery/README.md)
 
+## October 2026: Build around four themes from the interviews
+
+**Decision:** Use four themes to guide the design: excessive documentation, fragmented patient information, elusive information, and little say over tools. Work alongside existing systems instead of replacing them.
+**Why:** Each of the first three came up in 11 of 15 interviews, and the fourth in 7. Interviews also showed that frontline staff rarely choose their tools and that changes to large systems are slow.
+**What changed from Phase 1:** Fragmentation held up as a real problem, but it wasn't the only one. People also struggle to find information that is already in the chart.
+**Details:** [Phase 2](../phases/02-user-research/README.md)
+
 ---
 
-*Entries for Phases 2 to 4, including the pivot to nursing students, are in progress.*
+*Entries for Phases 3 and 4, including the pivot to nursing students, are in progress.*

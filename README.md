@@ -49,7 +49,7 @@ timeline
 | Phase | When | Status | Focus |
 |---|---|---|---|
 | [1. Problem discovery](phases/01-problem-discovery/README.md) | Sep 2026 | Done | Picked the domain, mapped existing tools, listed assumptions to test |
-| 2. User research | Sep to Oct 2026 | Done | 15 interviews, thematic analysis, personas |
+| [2. User research](phases/02-user-research/README.md) | Sep to Oct 2026 | Done | 15 interviews, thematic analysis, personas |
 | 3. Market validation | Oct to Nov 2026 | Done | Competitor teardown, market sizing, positioning |
 | 4. Prototyping | Nov 2026 to now | In progress | Three wireframe directions, information architecture, click-through prototype |
 | 5. Core platform and drills | Jan to Feb 2027 | Planned | Synthetic patient data layer, chart viewer, timed retrieval drills |
