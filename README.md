@@ -33,13 +33,12 @@ The feedback engine is planned around trained models rather than a general-purpo
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'fontSize': '18px', 'lineColor': '#94a3b8', 'cScale0': '#2e7d32', 'cScaleLabel0': '#ffffff', 'cScale1': '#b45309', 'cScaleLabel1': '#ffffff', 'cScale2': '#475569', 'cScaleLabel2': '#ffffff'}}}%%
 timeline
-    section Research · done
+    section Research and design · done
         Sep 2026 : 1 Problem discovery
         Sep to Oct 2026 : 2 User research
         Oct to Nov 2026 : 3 Market validation
-    section Design · now
         Nov to Dec 2026 : 4 Prototyping
-    section Build · planned
+    section Build · next
         Jan to Feb 2027 : 5 Core platform
         Feb to Mar 2027 : 6 Feedback models
         Apr 2027 : 7 Student testing
@@ -51,7 +50,7 @@ timeline
 | [1. Problem discovery](phases/01-problem-discovery/README.md) | Sep 2026 | Done | Picked the domain, mapped existing tools, listed assumptions to test |
 | [2. User research](phases/02-user-research/README.md) | Sep to Oct 2026 | Done | 15 interviews, thematic analysis, personas |
 | [3. Market validation](phases/03-market-validation/README.md) | Oct to Nov 2026 | Done | Competitor teardown, market sizing, positioning |
-| 4. Prototyping | Nov 2026 to now | In progress | Three wireframe directions, information architecture, click-through prototype |
+| [4. Prototyping](phases/04-prototyping/README.md) | Nov to Dec 2026 | Done | Nine sketch concepts, information architecture, 12-screen clickable prototype |
 | 5. Core platform and drills | Jan to Feb 2027 | Planned | Synthetic patient data layer, chart viewer, timed retrieval drills |
 | 6. Feedback models | Feb to Mar 2027 | Planned | Claim extraction and contradiction detection, trained on notes with planted errors |
 | 7. Student testing | Apr 2027 | Planned | Evaluate with real student notes written on synthetic patients |
