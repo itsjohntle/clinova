@@ -54,7 +54,7 @@ Planned differentiators were real-time record analysis, a patient timeline showi
 
 ## Feedback we got
 
-Advisor feedback named the main risk early: *"EHR are difficult to integrate with given the stringent criteria used to manage these records. You will need to be more specific and exact about how you will add value."* The same comments called the business model "a bit brief." Both points came back in later phases. See [docs/decisions.md](../../docs/decisions.md).
+Early reviewer feedback named the main risk: *"EHR are difficult to integrate with given the stringent criteria used to manage these records. You will need to be more specific and exact about how you will add value."* The same comments called the business model "a bit brief." Both points came back in later phases. See [docs/decisions.md](../../docs/decisions.md).
 
 ## What we would do differently
 
