@@ -47,10 +47,10 @@ Planned differentiators were real-time record analysis, a patient timeline showi
 | 1 | Patient data is fragmented across systems, and that makes it hard for clinicians to see the full picture. | **Held.** Fragmented patient information came up in 11 of 15 interviews. A nursing student described her chart as "a scavenger hunt." | Phase 2 |
 | 2 | AI finds patterns in large datasets better than humans do, so it saves clinicians time. | **Dropped as stated.** It was never sourced. The current product uses trained models for narrow, checkable jobs (extracting claims from a note and comparing them to the chart), and the student still does the finding. | Phase 3 / 4 |
 | 3 | Training on diverse datasets reduces bias against underrepresented groups. | **Changed.** Training data is now synthetic patients (Synthea), with labels from notes with deliberately planted errors. How well Synthea covers different populations is an open question. | Open |
-| 4 | AI suggestions support clinicians and never replace them. | **Held, and made stricter.** It became a product rule: every flag must link to the chart evidence behind it. | Phase 3 / 4 |
+| 4 | AI suggestions support clinicians and never replace them. | **Held, and made stricter.** It became a product rule: every flag must link to the chart evidence behind it. | [Phase 3](../03-market-validation/README.md) |
 | 5 | Privacy and HIPAA compliance will be maintained. | **Settled by design.** The product uses only synthetic patients and never touches real patient data. | Phase 3 |
-| (unstated) | An independent team can integrate with hospital EHRs. | **Dropped.** Hospital EHRs are closed systems with approval and data-access hurdles. This led to the pivot toward training nursing students on infrastructure we control. | Phase 2 / 3 |
-| (unstated) | The main users are physicians and care teams. | **Changed.** The primary user is now the nursing student. | Phase 2 / 3 |
+| (unstated) | An independent team can integrate with hospital EHRs. | **Dropped.** Hospital EHRs are closed systems with approval and data-access hurdles. This led to the pivot toward training nursing students on infrastructure we control. | [Phase 3](../03-market-validation/README.md) |
+| (unstated) | The main users are physicians and care teams. | **Changed.** The primary user is now the nursing student. | [Phase 3](../03-market-validation/README.md) |
 
 ## Feedback we got
 

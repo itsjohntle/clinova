@@ -24,6 +24,14 @@ Key decisions and pivots, newest last. Each entry records what we decided, why, 
 **What changed from Phase 1:** Fragmentation held up as a real problem, but it wasn't the only one. People also struggle to find information that is already in the chart.
 **Details:** [Phase 2](../phases/02-user-research/README.md)
 
+## November 2026: Focus on nursing students and build on synthetic patients
+
+**Decision:** Build a charting practice platform for nursing students on synthetic patients (Synthea) in a FHIR data layer. The two core features are chart retrieval drills and feedback that checks notes and SBAR handoffs against the chart.
+**Why:** The problems from Phase 2 live inside hospital EHRs, which an outside team can't reach without approvals and data agreements. Student participants described the same struggle to find information in a chart, and we can build for them on data we control. Of the three competitors we reviewed, none offers timed retrieval drills or feedback checked against the chart.
+**What we gave up:** Working clinicians as the main user, and direct integration with hospital systems.
+**Rule added:** Every AI flag must link to the chart value behind it.
+**Details:** [Phase 3](../phases/03-market-validation/README.md)
+
 ---
 
-*Entries for Phases 3 and 4, including the pivot to nursing students, are in progress.*
+*Entries for Phase 4 are in progress.*
