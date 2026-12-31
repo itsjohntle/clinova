@@ -194,13 +194,9 @@ None of the three tools offers timed retrieval drills or feedback checked agains
 ## 6. Next steps (Phase 4)
 
 - **Information architecture:** site map for students (dashboard, chart view, drills, note and SBAR editor, feedback, progress) and instructors (assignments, results, rubrics).
-- **Chart data model:** map the Synthea FHIR resources we use (Patient, Encounter, Observation, Condition, MedicationRequest, notes) to chart tabs.
-- **Wireframes:** low-fidelity wireframes for five flows: onboarding, a retrieval drill, writing a note or SBAR, reviewing feedback, and instructor assignments.
-- **Clickable prototype:** a mid-fidelity prototype of the drill and feedback flows.
-- **Technical spike:** load at least 10 Synthea patients into a FHIR server, add realistic clutter, and show them in a basic chart view.
-- **Feedback engine test:** run an early version on sample notes with planted errors, and record how many it catches and how many correct statements it wrongly flags.
-- **Usability check:** test the prototype with nursing students.
+- **Wireframes:** sketch competing design concepts for the core flows: onboarding, a retrieval drill, writing a note or SBAR, and reviewing feedback.
+- **Clickable prototype:** a low-fidelity prototype of the drill and feedback flows.
 
-Together, these will show whether the structure works, whether synthetic data can drive a realistic chart, and whether chart-grounded feedback can be trusted.
+See [Phase 4](../04-prototyping/README.md) for the result.
 
 Numbers in brackets refer to [sources](sources.md).
