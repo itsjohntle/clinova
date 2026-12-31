@@ -33,7 +33,7 @@ The first three feed each other. Notes are written for auditors, payers, and cou
 |---|---|
 | Unchanged findings get retyped every shift | Carry them forward for the nurse to confirm or edit |
 | Information is spread across tabs, apps, and organizations | One patient view, with a handoff that travels with the patient |
-| People need the trend and the abnormal results, not just the latest value | Filter history, with each summary line showing its source and date |
+| People need the trend and the abnormal results as well as the latest value | Filter history, with each summary line showing its source and date |
 | Frontline staff rarely choose their tools | Work alongside existing systems instead of replacing them |
 
 These ideas were aimed at working clinicians. The focus later moved to nursing students, but two of them carried over: helping people find what matters in a chart, and showing the source behind every claim.
