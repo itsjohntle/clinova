@@ -2,6 +2,8 @@
 
 A charting practice platform that teaches nursing students to find what matters in a messy patient chart and to write notes that match it.
 
+**Status:** research and design complete (September to December 2026). Build starts January 2027.
+
 [![SBAR feedback screen from the Clinova prototype: each flag links to the chart value behind it](phases/04-prototyping/screens/sbar-feedback.png)](https://www.figma.com/proto/P6OFGLbkMCMVz28QqENAX3)
 
 *Low-fidelity prototype. Click the image to try it in Figma.*
