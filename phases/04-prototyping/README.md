@@ -28,6 +28,20 @@ flowchart LR
     D -. Fix in editor .-> C
 ```
 
+## Screens
+
+**Chart Hunt drill:** find the baseline dry weight under a timer, in a chart with a duplicate entry as clutter.
+
+![Chart Hunt drill](screens/chart-hunt-drill.png)
+
+**SBAR editor:** four panels with a chart peek. Clicking a value inserts it with its source.
+
+![SBAR editor](screens/sbar-editor.png)
+
+**SBAR feedback:** the note says SpO2 95% on room air, and the chart shows 91% on 2 L. Every flag links to the chart value behind it.
+
+![SBAR feedback](screens/sbar-feedback.png)
+
 ## Design decisions
 
 | Decision | Why |
@@ -49,5 +63,6 @@ flowchart LR
 - [Report](report.md): concepts, features and their sources, interview evidence, usability principles, market fit
 - [Information architecture](information-architecture.md): screen map, screen contents, user journeys
 - [Wireframes](wireframes/): all nine hand-drawn concepts
+- [Screens](screens/): prototype screenshots
 
 All patient data in the prototype is synthetic.
