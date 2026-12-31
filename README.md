@@ -2,6 +2,10 @@
 
 A charting practice platform that teaches nursing students to find what matters in a messy patient chart and to write notes that match it.
 
+[![SBAR feedback screen from the Clinova prototype: each flag links to the chart value behind it](phases/04-prototyping/screens/sbar-feedback.png)](https://www.figma.com/proto/P6OFGLbkMCMVz28QqENAX3)
+
+*Low-fidelity prototype. Click the image to try it in Figma.*
+
 ## The problem
 
 Healthcare workers spend more time fighting their charting systems than using them. In 15 interviews with nurses, nursing and medical students, physicians, EMS, and healthcare leaders, four problems kept coming up:
@@ -11,7 +15,7 @@ Healthcare workers spend more time fighting their charting systems than using th
 - critical information that's hard to find
 - frontline staff having little say over the tools they use
 
-Nursing students feel this first. One described her chart as "a scavenger hunt." Another time, she spent 10 minutes looking for a patient's dry weight before giving up and asking a nurse.
+Nursing students feel this first. One student nurse described her chart as "a scavenger hunt" and once spent 10 minutes looking for a patient's dry weight before giving up and asking a nurse.
 
 ## What we're building
 
