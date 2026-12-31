@@ -30,14 +30,14 @@ Most of the evidence on SimChart comes from one survey of 72 students.
 | Finding | Design decision |
 |---|---|
 | Hospital EHRs are closed to outside teams | Build on synthetic patients (Synthea) in a FHIR data layer we control |
-| No competitor drills chart retrieval or checks notes against the chart | Make those the two core features |
+| None of the three competitors drills chart retrieval or checks notes against the chart | Make those the two core features |
 | Faculty choose the tools students use | Design short, assignable drills that complement SimChart |
 | Summaries can be wrong without warning | Every flag links to the chart value behind it |
 
 ## Limits
 
 - Hands-on reviews used free trials and public pages. We didn't see instructor or institutional features.
-- Ratings were checked by hand in fall 2026 and will change.
+- Ratings were checked by hand in late 2026 and will change.
 - Market figures come from research firm estimates, which vary widely between firms.
 - We didn't find a dollar figure for nursing education software, so we size the target by enrollment instead.
 

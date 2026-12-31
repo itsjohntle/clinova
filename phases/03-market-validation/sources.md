@@ -37,7 +37,7 @@ Sources for the figures in the [Phase 3 report](report.md). Links were checked i
 
 14. **Users.** AMBOSS. More than 2 million users in over 170 countries. https://careers.amboss.com/?p=19
 15. **Pricing.** AMBOSS. Student membership is $149 per year and includes 50 Qbank questions per month. https://www.amboss.com/us/pricing
-16. **Ratings.** Checked by the team in fall 2026.
+16. **Ratings.** Checked by the team in late 2026.
     - App Store, library app: 4.9 from 5.2K ratings. https://apps.apple.com/US/app/id1169487026
     - Google Play, library app: 4.7 from 1.8K ratings. https://play.google.com/store/apps/developer?id=AMBOSS
     - Trustpilot: 3.0 from 16 reviews. https://www.trustpilot.com/review/amboss.com
@@ -45,7 +45,7 @@ Sources for the figures in the [Phase 3 report](report.md). Links were checked i
 ### Boards & Beyond
 
 17. **Product and users.** McGraw Hill. "Boards & Beyond." https://www.mheducation.com/professional/program/boards-beyond.html
-18. **Ratings.** Checked by the team in fall 2026.
+18. **Ratings.** Checked by the team in late 2026.
     - Trustpilot: 2.8. https://www.trustpilot.com/review/boardsbeyond.com
     - WorthePenny: 3.1. https://www.worthepenny.com/
 
