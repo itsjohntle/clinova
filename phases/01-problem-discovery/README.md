@@ -1,6 +1,6 @@
 # Phase 1: Problem Discovery
 
-**Status:** Complete (2026-09-08 to 2026-09-17)
+**Status:** Complete (September 2026)
 
 **Outcome:** We picked a domain (clinical decision support for fragmented patient data) and formed the team. The specific product idea from this phase was later dropped, but the problem it targeted carried through to the current product.
 

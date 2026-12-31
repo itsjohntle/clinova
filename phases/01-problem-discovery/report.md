@@ -1,6 +1,6 @@
 # Phase 1 Report: Initial Direction
 
-*September 17, 2026*
+*September 2026*
 
 This report records the team's starting direction before any user research. The team charter written in the same phase is in [docs/team.md](../../docs/team.md). For what changed afterward, see the [Phase 1 summary](README.md).
 
@@ -33,7 +33,7 @@ The models would be trained on free and open access datasets, ranging from gener
 
 | Category | Examples | Limitation |
 |---|---|---|
-| EHR-native exchange | Epic Care Everywhere, Oracle Health, Seamless Exchange | Work well for exchanging and integrating records within existing systems, but not across different ecosystems. |
+| EHR-native exchange | Epic Care Everywhere, Oracle Health Seamless Exchange | Work well for exchanging and integrating records within existing systems, but not across different ecosystems. |
 | National exchange networks | CommonWell, Carequality, TEFCA/QHINs, eHealth Exchange | Locate and exchange records across organizations, but do not guarantee completeness, consistency, or reconciliation. |
 | Newer clinical AI tools | Abridge, Nuance DAX, Aidoc, Viz.ai | Capture a single visit or read a single scan. None builds the patient's full history over time. |
 

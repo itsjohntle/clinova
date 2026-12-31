@@ -1,6 +1,6 @@
 # Phase 1 Pitch Deck: One Current Record from Fragmented Data
 
-*September 17, 2026*
+*September 2026*
 
 Slide-by-slide text of the Phase 1 pitch. The full written version is in the [Phase 1 report](report.md).
 
@@ -67,7 +67,7 @@ Slide-by-slide text of the Phase 1 pitch. The full written version is in the [Ph
 
 | Category | Examples | Limitation |
 |---|---|---|
-| EHR-native exchange | Epic Care Everywhere, Oracle Health, Seamless Exchange | Works well inside one ecosystem, weak across different ones. |
+| EHR-native exchange | Epic Care Everywhere, Oracle Health Seamless Exchange | Works well inside one ecosystem, weak across different ones. |
 | National exchange networks | CommonWell, Carequality, TEFCA/QHINs, eHealth Exchange | Deliver records across organizations, with no guarantee they are complete or consistent. |
 | Newer clinical AI tools | Abridge, Nuance DAX, Aidoc, Viz.ai | Capture today's visit or read one scan. None builds the patient's full history over time. |
 
