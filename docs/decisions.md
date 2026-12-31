@@ -32,6 +32,9 @@ Key decisions and pivots, newest last. Each entry records what we decided, why, 
 **Rule added:** Every AI flag must link to the chart value behind it.
 **Details:** [Phase 3](../phases/03-market-validation/README.md)
 
----
+## December 2026: Desktop-only design around one core loop
 
-*Entries for Phase 4 are in progress.*
+**Decision:** Build a desktop web app around one loop: choose a case, run a timed Chart Hunt drill, write an SBAR, review feedback with chart evidence, and track progress. The sidebar stays outside the drill and the path inside it is linear. Feedback comes after submit, and instructor features stay light.
+**Why:** A full chart with tabs and a flowsheet doesn't fit a phone, and building for two platforms is too much for our team. A fixed, timed drill keeps the skill measurable. Faculty adoption matters, but a full grading tool would pull time away from the two core features.
+**What we gave up:** A mobile app, live flags while typing, full instructor grading tools, and streaks and daily goals.
+**Details:** [Phase 4](../phases/04-prototyping/README.md)
