@@ -71,6 +71,16 @@ docs/      team charter and decision log
 phases/    one folder per phase: goals, findings, and the documents produced
 ```
 
+## My role
+
+I'm John Le (JoL on the [team page](docs/team.md)).
+
+- **Started the project.** Picked healthcare as the domain, recruited the team, and co-wrote the team charter.
+- **Steered toward open data.** Hospital data access wasn't realistic, so I pushed to build on open and synthetic datasets. [Synthea](https://synthea.mitre.org/) became the base of the product.
+- **User research.** Recruited and interviewed participants, and worked on the [thematic analysis](phases/02-user-research/report.md#2-themes) that turned 15 interviews into four themes.
+- **Market and pivot.** Wrote the [SimChart teardown](phases/03-market-validation/report.md#elsevier-simchart), which found the gap Clinova fills: documentation practice with no feedback checked against the chart. Helped make the [pivot to nursing students](docs/decisions.md).
+- **Design.** Sketched two of the three [core concepts](phases/04-prototyping/report.md#2-wireframe-concepts), Chart-First and Mobile Drill Cards. The prototype's sidebar and core loop (dashboard, Chart Hunt drill, SBAR editor, feedback, progress) come from Chart-First, and Mobile Drill Cards showed that a full chart doesn't fit a phone, which led to the desktop-only decision. Built the base [information architecture](phases/04-prototyping/information-architecture.md) and tied each feature to [interview evidence](phases/04-prototyping/report.md#4-evidence-from-our-interviews).
+
 ## Team
 
 Six people with backgrounds in ML/AI engineering, cybersecurity, and software engineering. See [docs/team.md](docs/team.md).
