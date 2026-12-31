@@ -14,7 +14,7 @@ We are building a desktop web app only. A full patient chart with tabs and a flo
 
 ## 2. Wireframe concepts
 
-The team sketched [nine concepts](wireframes/) by hand on paper. Three of them became the core of the design. They differ in device, navigation, and core interaction, not just styling.
+The team sketched [nine concepts](wireframes/) by hand on paper. Three of them became the core of the design. They differ in device, navigation, and core interaction.
 
 | | 1. Chart-First | 2. Mobile Drill Cards | 3. Split-Screen Workspace |
 |---|---|---|---|
